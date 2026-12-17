@@ -67,12 +67,22 @@ const artistlinks = {
 
 const releases = [
     {
+        title: "too far gone",
+        cover: "https://i1.sndcdn.com/artworks-nJPKXgV0gBgYCZlU-nb5yYA-t500x500.jpg",
+        date: "12/16/26",
+        type: "single",
+        runtime: "2:13",
+        platforms: ["sc", "spt", "apl", "yt"],
+        rating: 1,
+        credits: ["c4pri - vocals, production", "crusafix - vocals"]
+    },
+    {
         title: "##nauseous",
         cover: "https://i1.sndcdn.com/artworks-yngq0sm1tpTKYidp-NYVg0g-t500x500.jpg",
         date: "7/14/26",
         type: "single",
         runtime: "2:10",
-        platforms: ["sc"],
+        platforms: ["sc", "spt", "apl", "yt"],
         rating: 0,
         credits: ["c4pri - vocals", "dime - production, vocals", "crusafix - vocals"]
     },
