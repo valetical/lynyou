@@ -9,7 +9,7 @@ const artistlinks = {
     leroy: "https://soundcloud.com/c0ncernn",
     "Lost Frog Productions": "https://lostfrog.bandcamp.com",
     yu89: "https://soundcloud.com/girlyu89",
-    yaxzerothree: "https://soundcloud.com/yaxzerothree"
+    "Juna Field": "https://soundcloud.com/junafield"
 };
 const streamclasses = {
     soundcloud: "sc",
