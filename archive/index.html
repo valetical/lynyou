@@ -24,7 +24,7 @@
                   body {
                     background: radial-gradient(circle at top, #0a0a0a 0%, #000 60%);
                     color: #a7a7a7;
-                    max-width: 1200px;
+                    max-width: 1100px;
                   }
 
                   section {
@@ -44,7 +44,7 @@
                   }
 
                   .soft2 {
-                    color: #444;
+                    color: #777;
                     margin-top: 0.1rem;
                     margin-bottom: 0.1rem;
                     font-size: 18px;
@@ -52,13 +52,11 @@
                   }
 
                   .names {
-                    color: #555;
+                    color: #777;
                     margin-top: 0.1rem;
                     margin-bottom: 0.1rem;
-                    margin-left: 5
                     font-size: 20px;
                     font-family: ralsei;
-                    text-align: righ
                   }
 
                   .label {
@@ -101,16 +99,10 @@
                   }
                   .projects {
                     display: grid;
-                    grid-template-columns: repeat(3, minmax(220px, 1fr));
+                    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 320px));
                     gap: .8rem;
                     margin-top: .5rem;
                     justify-content: center;
-                  }
-
-                  @media (max-width: 700px) {
-                    .projects {
-                      grid-template-columns: 1fr;
-                    }
                   }
 
                   .section-title {
@@ -142,7 +134,7 @@
               margin-top: 10px;
               background: rgba(0, 0, 0, 1);
               background-clip: padding-box;
-              border: 25px solid transparent;
+              border: 20px solid transparent;
               border-image: url("../images/textbox.gif") 15 / 25px repeat;
               border-image-slice: 27.6% fill;
               box-sizing: border-box;
@@ -191,6 +183,11 @@
       .yuzu {
           color: #6070b0;
       }
+      
+      html { scroll-behavior: smooth; }
+
+      .box ul { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; list-style: none; padding: 0; margin: auto 0 0; }
+      .jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; }
     </style>
   </head>
 
@@ -201,6 +198,15 @@
       <span class="name">other projects / archive</span>
     </div>
 -->
+
+    <nav class="jump">
+      <a href="#side-projects">current</a>
+      <a href="#formermain">former aliases</a>
+      <a href="#formerprojects">former projects</a>
+      <a href="#spam">spam</a>
+      <a href="#collectives">collectives</a>
+    </nav>
+
     <!--Music player-->
     <div id="musicplayer">
       <button id="player-toggle" onclick="togglePlayer()">
@@ -255,6 +261,12 @@
         <div class="names">lynion</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active Jul 2024 – now</div>
         <ul>
+          <!--
+                   <li class="soft" style="margin-top: 0.3rem">
+            what i consider my main project. originally started as an alt account but later evolved into its own thing
+            and became my main artist identity. there isn't a specific style i stick to for this alias
+          </li>
+          -->
           <li>
             <a href="https://soundcloud.com/lynyou"><span class="sc">SoundCloud</span></a>
           </li>
@@ -273,10 +285,6 @@
           <li>
             <a href="https://tiktok.com/@lynyouu1"> <span class="tik">Tik</span><span class="tok">Tok</span> </a>
           </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            what i consider my main project. originally started as an alt account but later evolved into its own thing
-            and became my main artist identity. there isn't a specific style i stick to for this alias
-          </li>
         </ul>
       </section>
 
@@ -287,16 +295,21 @@
         <div class="names">yuzuberri</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active Dec 2025 – now</div>
         <ul>
+          <li class="soft" style="margin-top: 0.3rem">
+            video game music covers, remixes and instrumentals
+          </li>
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
+            video game music covers and remixes, primarily focused on <a href="https://undertale.com">UNDERTALE</a> /
+            <a href="https://deltarune.com">DELTARUNE</a> and the surrounding fansong community. will also be used to
+            post instrumental tracks
+          </li>
+          -->
           <li>
             <a href="https://soundcloud.com/yuzuberri"><span class="sc">SoundCloud</span></a>
           </li>
           <li>
             <a href="https://www.youtube.com/@yuzuberr1"><span class="yt">YouTube</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            video game music covers and remixes, primarily focused on <a href="https://undertale.com">UNDERTALE</a> /
-            <a href="https://deltarune.com">DELTARUNE</a> and the surrounding fansong community. will also be used to
-            post instrumental tracks
           </li>
         </ul>
       </section>
@@ -306,6 +319,10 @@
         <div class="names">yanny</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active Dec 2023 – now</div>
         <ul>
+          <li class="soft" style="margin-top: 0.3rem">
+            hyperflip / EDM project by <a href="https://lynyou.com">lynU</a> and
+            <a href="https://alyxtrick.com">Alyx Trick</a> themed around popular audio & visual illusions
+          </li>
           <li>
             <a href="https://soundcloud.com/laurel-572942456"><span class="sc">SoundCloud</span></a>
           </li>
@@ -316,11 +333,6 @@
           <li>
             <a href="https://open.spotify.com/artist/1eGKEKKEYhhSiYKTU6g43A"><span class="spt">Spotify</span></a>
           </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            a duo dariacore / hyperflip / EDM project by <a href="https://lynyou.com">lynU</a> and
-            <a href="https://alyxtrick.com">Alyx Trick</a>. the project is themed around popular audio & visual
-            illusions
-          </li>
         </ul>
       </section>
 
@@ -330,9 +342,17 @@
         <a href="/c4pri">
           <div class="label capri">c4pri</div>
         </a>
-        <div class="names">☆ capri ☆</div>
+        <!--<div class="names">☆ capri ☆</div>-->
         <div class="soft2" style="margin-bottom: 0.8rem">active May 2020 – Dec 2023</div>
         <ul>
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
+            the alias i started releasing "serious" music under at 11 years old. over time, i became detached from the
+            name due to personal context surrounding it and i felt like the music no longer represented me. some c4pri
+            releases and features were later changed to lynU to get rid of confusion since it's all me and the music is
+            stylistically similar
+          </li>
+          -->
           <li>
             <a href="https://soundcloud.com/c4v"><span class="sc">SoundCloud</span></a>
           </li>
@@ -346,12 +366,6 @@
           <li>
             <a href="https://www.youtube.com/@c4pri"><span class="yt">YouTube</span></a>
           </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            the alias i started releasing "serious" music under at 11 years old. over time, i became detached from the
-            name due to personal context surrounding it and i felt like the music no longer represented me. some c4pri
-            releases and features were later changed to lynU to get rid of confusion since it's all me and the music is
-            stylistically similar
-          </li>
         </ul>
       </section>
 
@@ -360,6 +374,16 @@
         <!--  <div class="names">v_letical, val, valware</div> -->
         <div class="soft2" style="margin-bottom: 0.8rem">active Oct 2022 – Nov 2024</div>
         <ul>
+          <li class="soft" style="margin-top: 0.3rem">
+            the SoundCloud page is still available but all tracks are now under lynU
+          </li>
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
+            a more experimental outlet i created as a break from c4pri, focusing on styles and genres i hadn't
+            previously tried. the name is an old online username i've used since late 2018. the project is now inactive,
+            and all of its releases have been moved under lynU
+          </li>
+          -->
           <li>
             <a href="https://soundcloud.com/v_letical"><span class="sc">SoundCloud</span></a>
           </li>
@@ -368,11 +392,6 @@
           </li>
           <li>
             <a href="https://www.youtube.com/@valetical"><span class="yt">YouTube</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            a more experimental outlet i created as a break from c4pri, focusing on styles and genres i hadn't
-            previously tried. the name is an old online username i've used since late 2018. the project is now inactive,
-            and all of its releases have been moved under lynU
           </li>
         </ul>
       </section>
@@ -384,6 +403,9 @@
         <div class="names">katie kross, Lyn Rivers, a red letter day</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active Sep 2024 – Nov 2026</div>
         <ul>
+          <li class="soft" style="margin-top: 0.3rem">
+            indie rock project focused on more personal and guitar-driven music
+          </li>
           <li>
             <a href="https://soundcloud.com/redletterdiary"><span class="sc">SoundCloud</span></a>
           </li>
@@ -398,18 +420,8 @@
           <li>
             <a href="https://open.spotify.com/artist/2YWYSbsOOwBcDgwVK1DDI0"><span class="spt">Spotify</span></a>
           </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            an indie rock project focused on more personal and guitar-driven music. no longer active because i lost my passion for this type of music and other personal reasons
-          </li>
         </ul>
       </section>
-
-      <!-- <section class="project box">
-  <div class="label">chlorine99</div>
-  <div class="soft2" style="margin-bottom: .8rem;">active Apr 2021 - Jun 2021</div>
-  <ul>
-    <li class="soft" style="margin-top:0.3rem">you not hearing nothing about this one 🤣🤣🤣</li></ul>
-</section> -->
 
       <div class="section-title" id="formerprojects">former projects</div>
 
@@ -419,16 +431,18 @@
         </a>
         <div class="soft2" style="margin-bottom: 0.8rem">active Feb 2024 – Oct 2025</div>
         <ul>
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
+            started as a side project while making my album 'reverie'. used to post heavily edited or alternate versions
+            of some of my songs that were meant for 'reverie' along with some other indie rock songs. it eventually
+            evolved into its own thing before being retired in 2025 with its releases merging into red letter diary
+          </li>
+          -->
           <li>
             <a href="https://soundcloud.com/katiekross"><span class="sc">SoundCloud</span></a>
           </li>
           <li>
             <a href="https://open.spotify.com/artist/2YWYSbsOOwBcDgwVK1DDI0"><span class="spt">Spotify</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            started as a side project while making my album 'reverie'. used to post heavily edited or alternate versions
-            of some of my songs that were meant for 'reverie' along with some other indie rock songs. it eventually
-            evolved into its own thing before being retired in 2025 with its releases merging into red letter diary
           </li>
         </ul>
       </section>
@@ -437,28 +451,14 @@
         <div class="label">bleedingcanvas</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active May 2023 – Feb 2024</div>
         <ul>
-          <li>
-            <a href="https://soundcloud.com/bleedingcanvas"><span class="sc">SoundCloud</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
             a throwaway page i made when i was unhappy with the output of my main account. i later attached it to my
             main account and turned it into a dump for random tracks, but only a few tracks remain public
           </li>
-        </ul>
-      </section>
-
-      <section class="project box">
-        <div class="label">r4ichu</div>
-        <div class="soft2" style="margin-bottom: 0.8rem">active Sep 2023 – Oct 2024</div>
-        <ul>
+          -->
           <li>
-            <a href="https://soundcloud.com/1r4ichu"><span class="sc">SoundCloud</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            a short-lived account created in September 2023 to parody how formulaic the "digicore" sound became. i tried
-            to prove that it was easy to get attention making that style of music if you exaggerate it enough. some
-            lyrics are intentionally ridiculous for that reason. the songs were recorded by me using an AI voice filter
-            so that my voice wouldn't be recognizable
+            <a href="https://soundcloud.com/bleedingcanvas"><span class="sc">SoundCloud</span></a>
           </li>
         </ul>
       </section>
@@ -470,13 +470,15 @@
         <div class="names">siennacell</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active Jan 2024 – Jul 2025</div>
         <ul>
-          <li>
-            <a href="https://soundcloud.com/siennacell"><span class="sc">SoundCloud</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
             originally created to post flips and tracks inspired by the style of ambient trap beats i was into when i
             first started making music. over time, i moved away from that idea and posted some different styles of music
             aswell
+          </li>
+          -->
+          <li>
+            <a href="https://soundcloud.com/siennacell"><span class="sc">SoundCloud</span></a>
           </li>
         </ul>
       </section>
@@ -492,6 +494,24 @@
         </ul>
       </section>
 
+      <section class="project box">
+        <div class="label">r4ichu</div>
+        <div class="soft2" style="margin-bottom: 0.8rem">active Sep 2023 – Oct 2024</div>
+        <ul>
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
+            a short-lived account created in September 2023 to parody how formulaic the "digicore" sound became. i tried
+            to prove that it was easy to get attention making that style of music if you exaggerate it enough. some
+            lyrics are intentionally ridiculous for that reason. the songs were recorded by me using an AI voice filter
+            so that my voice wouldn't be recognizable
+          </li>
+          -->
+          <li>
+            <a href="https://soundcloud.com/1r4ichu"><span class="sc">SoundCloud</span></a>
+          </li>
+        </ul>
+      </section>
+
       <div class="section-title" id="spam">spam / dumps</div>
 
       <section class="project box">
@@ -501,7 +521,6 @@
           <li>
             <a href="https://soundcloud.com/c4lol"><span class="sc">SoundCloud</span></a>
           </li>
-          <li class="soft" style="margin-top: 0.3rem"></li>
         </ul>
       </section>
 
@@ -510,12 +529,14 @@
         <div class="names">aeronote, wux</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active Dec 2021 - Oct 2023</div>
         <ul>
-          <li>
-            <a href="https://soundcloud.com/c4prix"><span class="sc">SoundCloud</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
             created when i was scared to post different kinds of music to my main page and needed a place to release
             other things
+          </li>
+          -->
+          <li>
+            <a href="https://soundcloud.com/c4prix"><span class="sc">SoundCloud</span></a>
           </li>
         </ul>
       </section>
@@ -525,13 +546,15 @@
         <div class="names">per0xide, gr3mlol</div>
         <div class="soft2" style="margin-bottom: 0.8rem">active Aug 2020 - Nov 2021</div>
         <ul>
-          <li>
-            <a href="https://soundcloud.com/gremlife"><span class="sc">SoundCloud</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
             created in 2020 during a certain "bitcrushed vocals" trend on SoundCloud. i also used it as an alias for
             posting beats on YouTube at the time. the original SoundCloud account has since been deleted and the URL now
             belongs to an archive of tracks associated with gremlife and c4pri
+          </li>
+          -->
+          <li>
+            <a href="https://soundcloud.com/gremlife"><span class="sc">SoundCloud</span></a>
           </li>
         </ul>
       </section>
@@ -545,7 +568,7 @@
             <a href="https://soundcloud.com/14106lyn"><span class="sc">SoundCloud</span></a>
           </li>
           <li class="soft" style="margin-top: 0.3rem">
-            my current spam account, used to post extra songs, unfinished songs, remixes, etc.
+            current spam account, used to post extra songs, unfinished songs, remixes, etc.
           </li>
         </ul>
       </section>
@@ -565,7 +588,7 @@
             <a href="https://open.spotify.com/artist/2FoKEtWNsW0TbstjNSZY86"><span class="spt">Spotify</span></a>
           </li>
           <li class="soft" style="margin-top: 0.3rem">
-            a digicore collective i was heavily involved with alongside members like
+            digicore collective i was heavily involved with alongside members like
             <a href="https://soundcloud.com/1crusafix">crusafix</a>, <a href="https://alyxtrick.com">Alyx Trick</a>,
             <a href="https://soundcloud.com/omgisai">isai</a>, <a href="https://soundcloud.com/7akkiro">akkiro</a>,
             <a href="https://soundcloud.com/deepinparis">deepinparis</a>,
@@ -582,16 +605,18 @@
         <!--<div class="names">360partychat</div>-->
         <div class="soft2" style="margin-bottom: 0.8rem">active Jun 2024 – Mar 2025</div>
         <ul>
+          <!--
+                    <li class="soft" style="margin-top: 0.3rem">
+            another collective and technically a follow-up to afflicted. during this time, we tried moving away from the
+            digicore sound that afflicted was mainly known for and experimented with different styles. in retrospect, it
+            probably became the direction afflicted would've naturally taken anyways
+          </li>
+          -->
           <li>
             <a href="https://soundcloud.com/3six03six03six0"><span class="sc">SoundCloud</span></a>
           </li>
           <li>
             <a href="https://open.spotify.com/artist/5APK55HaYPWbmQQOFSA54F"><span class="spt">Spotify</span></a>
-          </li>
-          <li class="soft" style="margin-top: 0.3rem">
-            another collective and technically a follow-up to afflicted. during this time, we tried moving away from the
-            digicore sound that afflicted was mainly known for and experimented with different styles. in retrospect, it
-            probably became the direction afflicted would've naturally taken anyways
           </li>
         </ul>
       </section>
