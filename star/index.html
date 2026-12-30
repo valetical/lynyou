@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>★</title>
+
+        <style>
+            body {
+                margin: 0;
+                height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                overflow: hidden;
+                background-color: #000000;
+            }
+
+            img {
+                width: 500px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+
+    <body>
+        <img src="../images/starry%20only%20star.png" id="lol" />
+
+        <audio id="audio" src="imagineeredit.mp3"></audio>
+
+        <script>
+            const audio = document.getElementById("audio");
+            document.getElementById("lol").onclick = function () {
+                audio.paused ? audio.play() : audio.pause();
+            };
+        </script>
+        
+    </body>
+    
+</html>

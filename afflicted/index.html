@@ -42,9 +42,11 @@
         </a>
 
         <script>
+            const audio = document.getElementById("audio");
             document.getElementById("lol").onclick = function () {
-                document.getElementById("audio").play();
+                audio.paused ? audio.play() : audio.pause();
             };
         </script>
+        
     </body>
 </html>
